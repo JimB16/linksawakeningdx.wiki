@@ -1,0 +1,10 @@
+- Bank0
+- Bank28
+  - ...
+  - ingame-text
+- Bank29
+  - ingame-text
+- Bank62
+  - empty bank
+- Bank63
+  - some german text
